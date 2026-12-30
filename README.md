@@ -4,6 +4,7 @@
 ![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-6-1D99F3)
 ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-green)
 ![Platform](https://img.shields.io/badge/platform-Linux-orange)
+![Downloads](https://img.shields.io/github/downloads/ojen0k/clock-town-widget/total)
 
 A customizable desktop clock widget for KDE Plasma 6, inspired by the iconic Clock Tower from *The Legend of Zelda: Majora's Mask*.
 
@@ -63,6 +64,17 @@ Choose from twelve included visual styles:
 Python 3 is only required for developers who want to regenerate the visual styles. It is not required to use the widget.
 
 ## Installation
+
+### Install from GitHub Releases (Recommended)
+
+1. Download the latest `.plasmoid` file from the
+   [Releases page](https://github.com/ojen0k/clock-town-widget/releases/latest).
+2. Enter desktop edit mode in KDE Plasma.
+3. Open **Add Widgets**.
+4. Select **Get New Widgets → Install Widget From Local File**.
+5. Select the downloaded `.plasmoid` file.
+6. Add Clock Town Widget to your desktop.
+
 
 ### Manual installation
 
