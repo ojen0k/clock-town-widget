@@ -1,0 +1,51 @@
+
+# Private assets and design references
+/local-assets/
+/design/
+/references/
+
+clock_master.svg
+clock_day.svg
+clock_night.svg
+
+# IDE and editor settings
+.idea/
+.vscode/
+.antigravity/
+
+# Operating system files
+.directory
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and distribution artifacts
+/build/
+/dist/
+*.plasmoid
+
+# Logs and local environment
+*.log
+.env
+.env.*
+!.env.example
+
+# Local review archives
+clocktown-review.zip
+clocktown-review.tar.gz
+clocktown-cleanup.zip
+
+# Private development tools
+/scripts/generate_previews.py

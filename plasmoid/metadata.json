@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Id": "com.github.ojen0k.clocktownwidget",
+        "Name": "Clock Town Widget",
+        "Description": "A customizable desktop clock inspired by the Clock Tower from The Legend of Zelda: Majora's Mask.",
+        "Version": "1.0.0",
+        "Icon": "/icon.png",
+        "Category": "Date and Time",
+        "Authors": [
+            {
+                "Name": "ojen0k",
+                "Web": "https://github.com/ojen0k"
+            }
+        ],
+        "Website": "https://github.com/ojen0k/clock-town-widget",
+        "License": "GPL-3.0-or-later",
+        "Copyright": "Copyright © 2026 ojen0k"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+    <kcfgfile name=""/>
+
+    <group name="Appearance">
+
+        <entry name="clockStyle" type="String">
+            <default>classic</default>
+        </entry>
+
+        <entry name="clockOpacity" type="Int">
+            <default>100</default>
+            <min>20</min>
+            <max>100</max>
+        </entry>
+
+        <entry name="digitalClockSize" type="Int">
+            <default>100</default>
+            <min>50</min>
+            <max>150</max>
+        </entry>
+
+        <entry name="digitalClockPosition" type="String">
+            <default>bottom</default>
+        </entry>
+
+        <entry name="digitalClockColor" type="String">
+            <default>#ffffff</default>
+        </entry>
+
+        <entry name="digitalClockBackground" type="Bool">
+            <default>true</default>
+        </entry>
+
+        <entry name="digitalClockBackgroundOpacity" type="Int">
+            <default>80</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+
+    </group>
+
+    <group name="Animation">
+
+        <entry name="movementMode" type="String">
+            <default>mechanical</default>
+        </entry>
+
+        <entry name="hourMovementMode" type="String">
+            <default>mechanical</default>
+        </entry>
+
+        <entry name="animationDuration" type="Int">
+            <default>500</default>
+            <min>100</min>
+            <max>1500</max>
+        </entry>
+
+    </group>
+
+    <group name="General">
+
+        <entry name="showTooltip" type="Bool">
+            <default>true</default>
+        </entry>
+
+        <entry name="showDigitalClock" type="Bool">
+            <default>false</default>
+        </entry>
+
+        <entry name="timeFormat" type="String">
+            <default>24h</default>
+        </entry>
+
+        <entry name="showSeconds" type="Bool">
+            <default>true</default>
+        </entry>
+
+        <entry name="dayStart" type="Int">
+            <default>360</default>
+            <min>0</min>
+            <max>1439</max>
+        </entry>
+
+        <entry name="nightStart" type="Int">
+            <default>1080</default>
+            <min>0</min>
+            <max>1439</max>
+        </entry>
+
+    </group>
+
+
+    <group name="Sound">
+
+        <entry name="soundEnabled" type="Bool">
+            <default>true</default>
+        </entry>
+
+        <entry name="clockSoundFrequency" type="String">
+            <default>disabled</default>
+        </entry>
+
+        <entry name="transitionBells" type="Bool">
+            <default>false</default>
+        </entry>
+
+        <entry name="roosterSound" type="Bool">
+            <default>false</default>
+        </entry>
+
+        <entry name="wolfSound" type="Bool">
+            <default>false</default>
+        </entry>
+
+        <entry name="soundVolume" type="Int">
+            <default>50</default>
+            <min>0</min>
+            <max>100</max>
+        </entry>
+
+        <entry name="clockSoundPath" type="String">
+            <default></default>
+        </entry>
+
+        <entry name="bellSoundPath" type="String">
+            <default></default>
+        </entry>
+
+        <entry name="roosterSoundPath" type="String">
+            <default></default>
+        </entry>
+
+        <entry name="wolfSoundPath" type="String">
+            <default></default>
+        </entry>
+
+    </group>
+
+</kcfg>
